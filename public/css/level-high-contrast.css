@@ -1,0 +1,11 @@
+.level-card .drag-item {
+  background: #000 !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  padding: 6px 10px !important;
+  cursor: grab !important;
+  transition: all 0.2s ease !important;
+  user-select: none !important;
+  touch-action: none !important;
+}
